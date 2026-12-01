@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { BrowserRouter, Link, Navigate, Route, Routes, useNavigate, useParams } from 'react-router-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, CalendarDays, LockKeyhole, Pause, Play, Volume2, VolumeX, X } from 'lucide-react'
 import { chapters } from './data/chapters'
 import { gifts } from './data/gifts'
@@ -218,18 +218,31 @@ function ChapterReader() {
   const { id } = useParams()
   const navigate = useNavigate()
   const { unlockedCount } = useChristmasDate()
+  const reduceMotion = useReducedMotion()
   const chapterId = Number(id)
   const chapter = chapters.find((item) => item.id === chapterId)
   const [pageIndex, setPageIndex] = useState(Math.min(storageService.getProgress(chapterId) || 0, (chapter?.pages.length || 1) - 1))
+  const [touchHint, setTouchHint] = useState(null)
+  const touchHintTimer = useRef(null)
 
   useEffect(() => {
     if (chapterId > unlockedCount) navigate('/calendario', { replace: true })
   }, [chapterId, unlockedCount, navigate])
   useEffect(() => storageService.setProgress(chapterId, pageIndex), [chapterId, pageIndex])
+  useEffect(() => () => window.clearTimeout(touchHintTimer.current), [])
 
   if (!chapter) return <Navigate to="/404" replace />
   const page = chapter.pages[pageIndex]
-  const goTo = (next) => setPageIndex(Math.max(0, Math.min(chapter.pages.length - 1, next)))
+  const goToPage = (next) => setPageIndex(Math.max(0, Math.min(chapter.pages.length - 1, next)))
+  const flashTouchHint = (side) => {
+    setTouchHint(side)
+    window.clearTimeout(touchHintTimer.current)
+    touchHintTimer.current = window.setTimeout(() => setTouchHint(null), 240)
+  }
+  const turnPage = (side) => {
+    flashTouchHint(side)
+    goToPage(pageIndex + (side === 'previous' ? -1 : 1))
+  }
   const isChapterOne = chapterId === 1
 
   return (
@@ -242,7 +255,14 @@ function ChapterReader() {
       <div className="chapter-progress"><span style={{ width: `${((pageIndex + 1) / chapter.pages.length) * 100}%` }} /></div>
       <div className="book-stage">
         <AnimatePresence mode="wait">
-          <motion.article key={pageIndex} className={`book-page page-${page.kind}`} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={{ duration: 0.32 }}>
+          <motion.article
+            key={pageIndex}
+            className={`book-page page-${page.kind}`}
+            initial={reduceMotion ? false : { opacity: 0, x: 24 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={reduceMotion ? undefined : { opacity: 0, x: -24 }}
+            transition={{ duration: reduceMotion ? 0 : 0.32 }}
+          >
             {isChapterOne && page.kind === 'cover' && (
               <div className="chapter-one-cover">
                 <span className="cover-flourish" aria-hidden="true">✦</span>
@@ -296,18 +316,40 @@ function ChapterReader() {
               </div>
             )}
             {pageIndex === chapter.pages.length - 1 && <GiftReveal chapterId={chapterId} />}
+            <button
+              type="button"
+              className={`page-hotspot page-hotspot-previous ${touchHint === 'previous' ? 'is-active' : ''}`}
+              aria-label="Tocar el lateral izquierdo para ir a la página anterior"
+              disabled={pageIndex === 0}
+              onPointerDown={() => flashTouchHint('previous')}
+              onPointerCancel={() => setTouchHint(null)}
+              onClick={() => turnPage('previous')}
+            >
+              <ArrowLeft className="hotspot-indicator" size={20} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className={`page-hotspot page-hotspot-next ${touchHint === 'next' ? 'is-active' : ''}`}
+              aria-label="Tocar el lateral derecho para ir a la página siguiente"
+              disabled={pageIndex === chapter.pages.length - 1}
+              onPointerDown={() => flashTouchHint('next')}
+              onPointerCancel={() => setTouchHint(null)}
+              onClick={() => turnPage('next')}
+            >
+              <ArrowRight className="hotspot-indicator" size={20} aria-hidden="true" />
+            </button>
           </motion.article>
         </AnimatePresence>
       </div>
       <footer className="reader-controls">
-        <button type="button" onClick={() => goTo(pageIndex - 1)} disabled={pageIndex === 0}><ArrowLeft size={18} /><span>Anterior</span></button>
+        <button type="button" aria-label="Página anterior" onClick={() => goToPage(pageIndex - 1)} disabled={pageIndex === 0}><ArrowLeft size={18} /><span>Anterior</span></button>
         <div className="page-dots">
-          {chapter.pages.map((_, index) => <button key={index} aria-label={`Ir a página ${index + 1}`} className={index === pageIndex ? 'active' : ''} onClick={() => goTo(index)} />)}
+          {chapter.pages.map((_, index) => <button key={index} aria-label={`Ir a página ${index + 1}`} className={index === pageIndex ? 'active' : ''} onClick={() => goToPage(index)} />)}
         </div>
         {pageIndex === chapter.pages.length - 1 ? (
           <Link className="next-link" to="/calendario">Índice <ArrowRight size={18} /></Link>
         ) : (
-          <button type="button" onClick={() => goTo(pageIndex + 1)}>Siguiente <ArrowRight size={18} /></button>
+          <button type="button" aria-label="Página siguiente" onClick={() => goToPage(pageIndex + 1)}>Siguiente <ArrowRight size={18} /></button>
         )}
       </footer>
       {chapterId === 18 && pageIndex === chapter.pages.length - 1 && (
