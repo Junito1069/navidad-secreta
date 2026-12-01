@@ -1,6 +1,6 @@
 export const chapterTitles = [
   'La noche en que todo comenzó',
-  'Dos caminos que ya se conocían.',
+  'Cuando empezó a importarle demasiado',
   'Después de aquella noche.',
   'Conversaciones que se hicieron costumbre.',
   'Tres meses y un sentimiento.',
@@ -84,6 +84,90 @@ export const chapters = chapterTitles.map((title, index) => {
         },
       ],
       closingMessage: 'La historia continúa en el capítulo 2.',
+    }
+  }
+  if (id === 2) {
+    return {
+      id,
+      title,
+      subtitle: 'Cuando una presencia comenzó a sentirse importante.',
+      date: '2026-12-02',
+      introduction: 'Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar.',
+      pages: [
+        { kind: 'cover' },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar. Si algo había quedado claro era que él había encontrado una manera de acercarse a ella, y no parecía tener muchas intenciones de desaprovecharla.',
+            'De vez en cuando volvía a preguntarle por aquella pulsera. Quizás la pregunta no era tan importante como parecía, pero tenía un propósito que él conocía muy bien: encontrar cualquier motivo para iniciar una conversación, llamar su atención y seguir formando parte de sus días.',
+            'Mientras tanto, había algo más que los mantenía conectados: un grupo de WhatsApp.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Allí compartían conversaciones, bromas y llamadas. A ella le encantaba hacer llamadas con aquellas personas. Disfrutaba de esos momentos en grupo, de escuchar las voces y participar en las conversaciones. Para ella quizás era una manera más de compartir y pasar el tiempo.',
+            'Pero él tenía una pequeña diferencia.',
+            'Entre todas aquellas personas, había alguien a quien realmente quería escuchar: a ella.',
+            'No era que no pudiera participar en las conversaciones de los demás. Era que, cuando ella estaba presente, su atención encontraba fácilmente un lugar al cual dirigirse.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Poco a poco, empezó a darse cuenta de que ya no le bastaba con coincidir con ella en un grupo. Quería conocerla más, tener sus propias conversaciones y encontrar momentos en los que no hiciera falta que hubiera nadie más alrededor.',
+            'Sin embargo, no todo iba a ser tan sencillo.',
+            'En medio de aquella cercanía apareció otro muchacho que también comenzó a acercarse a ella. Parecía tener un interés que iba más allá de una simple amistad.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Y aunque todavía no existía entre ellos una relación que le permitiera reclamar algo, él no pudo evitar sentir que alguien estaba intentando ocupar un espacio que, en su corazón, ya comenzaba a considerar especial.',
+            'Quizás aquel muchacho quiso acercarse demasiado. Quizás intentó convertirse en alguien importante para ella. Él sintió que podía perder una oportunidad que ni siquiera sabía si realmente tenía.',
+            'Pero, con el paso del tiempo, las conversaciones entre ellos continuaron.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Ella y aquel grupo fueron dejando de compartir tantos momentos, y las circunstancias permitieron que él pudiera acercarse más y conocerla mejor.',
+            'Entonces comenzaron a aparecer más encuentros.',
+            'Ya no se trataba solamente de una pulsera, de una llamada grupal o de encontrar una excusa para escribirle. Poco a poco fueron acumulando momentos propios, experiencias y conversaciones que hacían que aquella conexión tuviera cada vez más importancia.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Pero hubo una situación que él no pudo ignorar tan fácilmente.',
+            'En una ocasión se organizó una comida. Aquel muchacho también quería ir, pero parecía preferir que ella fuera solamente con él. Ella aceptó la invitación y, aunque también invitó a nuestro protagonista, aquello no terminó de hacerle sentir tranquilo.',
+            'Él no entendía por qué había aceptado una invitación de alguien que, desde su perspectiva, había demostrado tener otras intenciones.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'No se trataba simplemente de ir a comer. Lo que le incomodaba era la posibilidad de que se estuviera permitiendo un acercamiento que él consideraba que debía tener ciertos límites.',
+            'Sin embargo, había un detalle importante: él nunca le expresó realmente lo que estaba pensando.',
+            'Se quedó con sus dudas, con su incomodidad y con una conversación que nunca llegó a tener. Por fuera quizás todo parecía estar bien, pero por dentro comenzó a preguntarse si valía la pena continuar acercándose.',
+          ],
+        },
+        {
+          kind: 'text',
+          paragraphs: [
+            'Incluso pensó en detenerse.',
+            'No quería estar en una historia donde sintiera que debía competir por la atención de alguien. Tampoco quería acercarse a una persona que, según lo que él entendía, podía estar dando oportunidades a alguien más sin sentir lo mismo por esa persona.',
+            'Pero ¿cómo podía pedir claridad si ni siquiera había encontrado la manera de expresar lo que sentía?',
+            'Todavía no eran novios. No habían establecido promesas ni acuerdos.',
+          ],
+        },
+        {
+          kind: 'closing',
+          text: 'A veces, el amor no llega anunciándose. A veces comienza con una amistad, una conversación y una simple excusa que termina significando mucho más.',
+          finalLine: 'Y él estaba empezando a descubrirlo, aunque todavía no supiera qué hacer con todo aquello.',
+        },
+      ],
+      closingMessage: 'La historia continúa en el capítulo 3.',
     }
   }
   if (id === 18) {

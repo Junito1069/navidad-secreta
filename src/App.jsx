@@ -307,11 +307,28 @@ function ChapterReader() {
                 <Link className="closing-calendar-link" to="/calendario">Volver al calendario <ArrowRight size={16} /></Link>
               </div>
             )}
+            {!isChapterOne && page.kind === 'closing' && (
+              <div className="chapter-closing">
+                <span className="closing-ornament" aria-hidden="true">✦</span>
+                <blockquote>{page.text}</blockquote>
+                <p className="closing-final-line">{page.finalLine}</p>
+                <p className="closing-invitation">{chapter.closingMessage}</p>
+                <Link className="closing-calendar-link" to="/calendario">Volver al calendario <ArrowRight size={16} /></Link>
+              </div>
+            )}
             {!isChapterOne && page.kind === 'quote' ? <blockquote>{page.text}</blockquote> : null}
-            {!isChapterOne && page.kind !== 'quote' && (
+            {!isChapterOne && page.kind === 'text' && (
               <div className="page-text">
-                {pageIndex > 0 && <p className="dropcap">{page.text}</p>}
-                {pageIndex === 0 && <p>{chapter.introduction}</p>}
+                {page.paragraphs ? (
+                  <div className="story-page-copy">
+                    {page.paragraphs.map((paragraph, index) => <p className={index === 0 ? 'dropcap' : undefined} key={paragraph}>{storyParagraph(paragraph)}</p>)}
+                  </div>
+                ) : (
+                  <>
+                    {pageIndex > 0 && <p className="dropcap">{page.text}</p>}
+                    {pageIndex === 0 && <p>{chapter.introduction}</p>}
+                  </>
+                )}
                 {page.note && <span className="editing-note">{page.note}</span>}
               </div>
             )}
