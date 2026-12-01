@@ -1,6 +1,4 @@
-git add netlify.toml README.md
-git commit -m "Configure Netlify deployment"
-git push origin main[build]
+[build]
   command = "npm run build"
   publish = "dist"
 
