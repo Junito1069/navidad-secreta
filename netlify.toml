@@ -8,4 +8,7 @@
 [[redirects]]
   from = "/*"
   to = "/index.html"
-  status = 200
+  status = 200  git add netlify.toml
+  git commit -m "Fix Netlify deployment configuration"
+  git pull --rebase origin main
+  git push origin main

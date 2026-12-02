@@ -17,7 +17,9 @@ const Snow = () => (
 )
 
 function storyParagraph(text) {
-  return text.split(/(la J|Javiero)/g).map((part, index) => {
+  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|la J|Javiero)/g).map((part, index) => {
+    if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>
+    if (part.startsWith('*') && part.endsWith('*')) return <em key={index}>{part.slice(1, -1)}</em>
     if (part === 'la J') return <strong className="story-emphasis" key={index}>{part}</strong>
     if (part === 'Javiero') return <em key={index}>{part}</em>
     return part
@@ -224,12 +226,16 @@ function ChapterReader() {
   const [pageIndex, setPageIndex] = useState(Math.min(storageService.getProgress(chapterId) || 0, (chapter?.pages.length || 1) - 1))
   const [touchHint, setTouchHint] = useState(null)
   const touchHintTimer = useRef(null)
+  const pageDotsRef = useRef(null)
 
   useEffect(() => {
     if (chapterId > unlockedCount) navigate('/calendario', { replace: true })
   }, [chapterId, unlockedCount, navigate])
   useEffect(() => storageService.setProgress(chapterId, pageIndex), [chapterId, pageIndex])
   useEffect(() => () => window.clearTimeout(touchHintTimer.current), [])
+  useEffect(() => {
+    pageDotsRef.current?.querySelector('.active')?.scrollIntoView({ block: 'nearest', inline: 'center' })
+  }, [pageIndex])
 
   if (!chapter) return <Navigate to="/404" replace />
   const page = chapter.pages[pageIndex]
@@ -277,7 +283,7 @@ function ChapterReader() {
               <div className="portadilla">
                 <p>Capítulo {String(chapterId).padStart(2, '0')}</p>
                 <h1>{chapter.title}</h1>
-                <h2>{chapter.subtitle}</h2>
+                {chapter.subtitle && <h2>{chapter.subtitle}</h2>}
                 <div className="flourish">✦</div>
               </div>
             )}
@@ -310,9 +316,9 @@ function ChapterReader() {
             {!isChapterOne && page.kind === 'closing' && (
               <div className="chapter-closing">
                 <span className="closing-ornament" aria-hidden="true">✦</span>
-                <blockquote>{page.text}</blockquote>
-                <p className="closing-final-line">{page.finalLine}</p>
-                <p className="closing-invitation">{chapter.closingMessage}</p>
+                <blockquote>{storyParagraph(page.text)}</blockquote>
+                <p className="closing-final-line">{storyParagraph(page.finalLine)}</p>
+                {chapter.closingMessage && <p className="closing-invitation">{chapter.closingMessage}</p>}
                 <Link className="closing-calendar-link" to="/calendario">Volver al calendario <ArrowRight size={16} /></Link>
               </div>
             )}
@@ -321,6 +327,7 @@ function ChapterReader() {
               <div className="page-text">
                 {page.paragraphs ? (
                   <div className="story-page-copy">
+                    {page.heading && <h2 className="story-section-heading">{page.heading}</h2>}
                     {page.paragraphs.map((paragraph, index) => <p className={index === 0 ? 'dropcap' : undefined} key={paragraph}>{storyParagraph(paragraph)}</p>)}
                   </div>
                 ) : (
@@ -360,7 +367,7 @@ function ChapterReader() {
       </div>
       <footer className="reader-controls">
         <button type="button" aria-label="Página anterior" onClick={() => goToPage(pageIndex - 1)} disabled={pageIndex === 0}><ArrowLeft size={18} /><span>Anterior</span></button>
-        <div className="page-dots">
+        <div className="page-dots" ref={pageDotsRef}>
           {chapter.pages.map((_, index) => <button key={index} aria-label={`Ir a página ${index + 1}`} className={index === pageIndex ? 'active' : ''} onClick={() => goToPage(index)} />)}
         </div>
         {pageIndex === chapter.pages.length - 1 ? (

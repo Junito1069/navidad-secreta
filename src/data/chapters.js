@@ -26,6 +26,213 @@ const pendingPages = (chapterNumber) => [
   { kind: 'text', text: 'Pendiente de edición.', note: 'Cierre de capítulo' },
 ]
 
+const chapterTwoContent = `# Capítulo 2
+
+## Cuando empezó a importarle demasiado
+Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar. Si algo había quedado claro era que él había encontrado una manera de acercarse a ella, y no parecía tener muchas intenciones de desaprovecharla.
+
+De vez en cuando volvía a preguntarle por aquella pulsera. Quizás la pregunta no era tan importante como parecía, pero tenía un propósito que él conocía muy bien: encontrar cualquier motivo para iniciar una conversación, llamar su atención y seguir formando parte de sus días.
+
+Mientras tanto, había algo más que los mantenía conectados: un grupo de WhatsApp.
+
+Allí compartían conversaciones, bromas y llamadas. A ella le encantaba hacer llamadas con aquellas personas. Disfrutaba de esos momentos en grupo, de escuchar las voces y participar en las conversaciones.
+
+Pero él tenía una pequeña diferencia.
+
+Entre todas aquellas personas, había alguien a quien realmente quería escuchar: a ella.
+
+Poco a poco empezó a darse cuenta de que ya no le bastaba con coincidir con ella en un grupo. Quería conocerla más, tener sus propias conversaciones y encontrar momentos en los que no hiciera falta que hubiera nadie más alrededor.
+
+Sin embargo, no todo iba a ser tan sencillo.
+
+### Cuando apareció alguien más
+En medio de aquella cercanía apareció otro muchacho que también comenzó a acercarse a ella. Desde su perspectiva, parecía tener un interés que iba más allá de una simple amistad.
+
+Y aunque todavía no existía entre ellos una relación que le permitiera reclamar algo, él no pudo evitar sentir que alguien estaba intentando ocupar un espacio que, en su corazón, ya comenzaba a considerar especial.
+
+Quizás aquel muchacho quiso acercarse demasiado. Quizás intentó convertirse en alguien importante para ella. Él no podía saber con certeza qué estaba pasando entre ellos, pero sí sabía lo que aquella situación despertaba en su interior: el temor de perder una oportunidad que ni siquiera sabía si realmente tenía.
+
+Con el paso del tiempo, las conversaciones entre ellos continuaron. Ella fue dejando de compartir tantos momentos con aquel grupo y las circunstancias permitieron que él pudiera acercarse más y conocerla mejor.
+
+Entonces comenzaron a aparecer más encuentros.
+
+Ya no se trataba solamente de una pulsera, de una llamada grupal o de encontrar una excusa para escribirle. Poco a poco fueron acumulando momentos propios, experiencias y conversaciones que hacían que aquella conexión tuviera cada vez más importancia.
+
+Pero hubo una situación que volvió a despertar sus dudas.
+
+### Una comida que dejó preguntas
+Tiempo atrás, ella había organizado una comida para compartir con él y con su prima. Había sido uno de esos momentos en los que varias personas podían reunirse y pasar un buen rato.
+
+Sin embargo, después ocurrió algo que no esperaba.
+
+Aquel muchacho también quiso preparar una comida, pero esta vez parecía tener una intención diferente: quería compartirla únicamente con ella. De alguna manera, aquello parecía ser una respuesta a la comida que ella había organizado anteriormente con él y su prima, como si ahora quisiera tener una oportunidad de compartir un momento a solas con ella.
+
+Ella aceptó la invitación, pero también invitó a él y a otras personas.
+
+Aun así, aquello no terminó de hacerlo sentir tranquilo.
+
+No era simplemente una cuestión de ir a comer. Lo que le incomodaba era la sensación de que aquel muchacho estaba buscando un acercamiento más personal y que ella, quizás por compromiso o por no rechazar la invitación, estaba permitiendo que sucediera.
+
+Él no podía saber si ella lo veía de esa manera o si para ella todo aquello no significaba más que una amistad.
+
+Desde su perspectiva, si no existía un interés de su parte, habría sido mejor establecer ciertos límites. Pero también entendía que no podía decidir por ella ni exigirle algo que nunca habían acordado.
+
+Lo que verdaderamente le dolía era no saber qué lugar ocupaba él en medio de todo aquello.
+
+Y había algo que lo hacía todavía más complicado: nunca le expresó realmente lo que estaba pensando.
+
+Se quedó con sus dudas, con su incomodidad y con una conversación que nunca llegó a tener. Por fuera quizás todo parecía estar bien, pero por dentro comenzó a preguntarse si valía la pena continuar acercándose.
+
+Con el tiempo, aquella situación quedó atrás. Parecía que las cosas volvían a estar tranquilas y que finalmente podría seguir conociéndola sin tantas preocupaciones.
+
+Pero entonces apareció alguien más.
+
+Y esta vez la situación lo afectaría de una manera diferente.
+
+### El jueves que decidió alejarse
+Se trataba de un vecino de ella.
+
+Entre ambos parecía existir cierta cercanía que, desde la perspectiva de él, resultaba un poco extraña. No sabía exactamente qué ocurría ni cuáles eran las intenciones de cada uno, pero algunas cosas comenzaron a recordarle demasiado lo que ya había vivido con el muchacho anterior.
+
+En aquel tiempo, él acostumbraba visitar la casa de ella los fines de semana. También compartían llamadas y, poco a poco, esos encuentros se estaban convirtiendo en parte de su rutina.
+
+Además, ella tenía la intención de llevar a aquel vecino a la iglesia.
+
+Un día, mientras estaban en una llamada, él le preguntó si podía ir a su casa el domingo.
+
+La respuesta de ella fue algo que no esperaba.
+
+Le pidió que esperara un momento y se quedó en silencio para hablar con su mamá. Antes de que silenciara la llamada, él alcanzó a escuchar parte de lo que decía. No pudo entender toda la conversación, pero escuchó algo que le llamó la atención y que lo hizo sospechar que había algo más detrás de aquella situación.
+
+Cuando volvió a hablar con él, ella le dijo que mejor no fuera a su casa.
+
+Quizás para otra persona aquello habría sido un detalle sin demasiada importancia. Pero para él no lo fue.
+
+Lo que más le afectó no fue solamente que le dijera que no fuera. Fue la manera en que sucedió. Sintió que le estaban ocultando algo y que, de repente, había una situación de la que él no debía enterarse.
+
+No eran novios. No tenían una relación ni habían establecido ningún compromiso. Él lo sabía perfectamente.
+
+Pero estaba desarrollando sentimientos. Estaba dedicando tiempo a conocerla y empezaba a encariñarse de una manera que ya no podía considerar insignificante.
+
+Por eso, aquella vez decidió detenerse.
+
+Era jueves. Después de esa conversación dejó de hablarle y no volvieron a comunicarse hasta el sábado.
+
+No fue un silencio para castigarla ni una estrategia para conseguir que lo buscara. Fue una manera de tomar distancia. No quería continuar acercándose si cada vez que aparecía una situación así terminaba sintiéndose inseguro y preguntándose qué estaba pasando realmente.
+
+Pensó que era mejor detenerse antes de encariñarse todavía más y terminar con el corazón roto.
+
+### Decidió confiar, aunque todavía tenía dudas
+Cuando volvieron a hablar, ella intentó explicarle lo sucedido. Le dijo que no quería que él se sintiera mal.
+
+Intentó hacerle entender que las cosas no habían ocurrido de la manera en que él las estaba imaginando.
+
+Él recordaba lo que había alcanzado a escuchar durante aquella llamada, y por eso le costaba simplemente dejar pasar lo sucedido.
+
+Sin embargo, mientras ella hablaba, hubo algo que lo hizo detenerse.
+
+No sabía explicar exactamente qué era. Quizás fue la sinceridad que percibió en sus palabras, quizás la manera en que intentó aclarar las cosas. Lo cierto es que decidió confiar en ella.
+
+No entendía del todo cómo había terminado perdonando aquella situación, pero lo hizo.
+
+Quiso creer que había una explicación y que sus palabras eran sinceras.
+
+Por un momento pensó que aquello podía quedar atrás.
+
+Pero la historia todavía no había terminado.
+
+Tiempo después, ella le contó que aquel vecino le había propuesto salir a comer helado y que ella había aceptado. Finalmente, no fueron porque la lluvia lo impidió.
+
+Y otra vez apareció aquella sensación que él tanto quería evitar.
+
+No era solamente la invitación. Era que, después de todo lo que había ocurrido, sentía que la historia volvía a repetirse. Desde su perspectiva, aceptar ese tipo de propuestas podía dar a entender que existía una oportunidad para alguien que quizás ella no veía de la misma manera.
+
+Pero él no podía saber con seguridad qué significaban aquellas decisiones para ella.
+
+Lo que sí sabía era cómo lo hacían sentir.
+
+Y esta vez le dolió todavía más porque se trataba de alguien que vivía cerca de ella, alguien con quien compartía cierta cercanía y a quien incluso tenía pensado llevar a la iglesia.
+
+Mientras tanto, algunas personas de la iglesia comenzaron a comentar que ambos se veían bien juntos.
+
+A él no le preocupaban demasiado los comentarios de los demás. No era lo que la gente dijera lo que más le afectaba. Lo que realmente le importaba era lo que estaba sucediendo entre ellos.
+
+Y finalmente ocurrió: ella sí terminó llevándolo a la iglesia y compartiendo tiempo con él.
+
+Aquello hizo que todo pesara todavía más.
+
+Él nunca había imaginado que llegaría a sentirse así por alguien con quien todavía no tenía una relación. Tampoco había pensado que una historia que comenzó con una pulsera y una excusa para conversar terminaría provocándole tantas dudas.
+
+En aquel momento, sinceramente, no pensaba seguir hablando con ella.
+
+Había llegado a un punto en el que prefería alejarse antes que continuar desarrollando sentimientos por alguien mientras no sabía si ambos estaban viendo las cosas de la misma manera.
+
+No quería volver a pasar por lo mismo. No quería seguir ilusionándose, interpretando señales y preguntándose si realmente existía un interés de su parte.
+
+Y, aunque después logró perdonar y seguir adelante, nunca olvidó lo que sintió durante aquellos días.
+
+### Lo que todavía no sabía decir
+Había algo que él todavía no terminaba de comprender: no podía pedirle que actuara como su pareja cuando todavía no lo eran. No habían establecido promesas, no habían hablado de exclusividad y ella no tenía la obligación de darle explicaciones como si existiera un compromiso entre ambos.
+
+Pero eso no hacía que sus sentimientos fueran menos reales.
+
+Él estaba empezando a quererla de una manera diferente. Cada encuentro tenía más significado, cada conversación le importaba un poco más y cada situación que involucraba a otra persona despertaba preguntas que antes ni siquiera se habría hecho.
+
+Quizás el problema también estaba en que nunca encontraba la manera correcta de hablar de lo que sentía. Guardaba sus molestias, intentaba interpretar sus acciones y, cuando algo le dolía demasiado, su primera reacción era alejarse.
+
+No sabía que, a veces, el silencio podía hacer más grande una situación que una conversación sincera quizás habría podido aclarar.
+
+A pesar de todo, la historia no terminó allí.
+
+Volvieron a hablar. Él decidió darle otra oportunidad a la confianza y continuaron compartiendo momentos. No porque hubiera olvidado todo lo sucedido, sino porque algo en ella todavía le hacía pensar que valía la pena conocerla un poco más.
+
+Quizás no entendía por qué seguía eligiendo acercarse después de tantas dudas. Quizás tampoco sabía explicar por qué, incluso cuando pensaba que lo mejor era marcharse, algo lo hacía quedarse.
+
+Lo cierto era que aquella muchacha ya no era simplemente alguien con quien conversaba.
+
+Se estaba convirtiendo en alguien cuya presencia le importaba mucho más de lo que había imaginado.
+
+**Porque antes de que dos personas descubran que se aman, a veces tienen que descubrir cuánto les importa la presencia de la otra.**
+
+*Y él estaba empezando a descubrirlo. Todavía no sabía cómo expresar lo que sentía, ni cómo interpretar todo lo que estaba viviendo. Pero ya había algo que tenía claro: su corazón comenzaba a involucrarse mucho más de lo que había planeado.*`
+
+const createChapterTwoPages = () => {
+  const blocks = chapterTwoContent.trim().split(/\n\n+/).flatMap((block) => {
+    const newline = block.indexOf('\n')
+    if (newline < 0 || !/^#{1,3} /.test(block)) return [block]
+    return [block.slice(0, newline), block.slice(newline + 1)]
+  })
+  const narrative = blocks.slice(2, -2)
+  const pages = [{ kind: 'cover' }]
+  let heading
+  let paragraphs = []
+  let length = 0
+
+  const addPage = () => {
+    if (paragraphs.length === 0) return
+    pages.push({ kind: 'text', heading, paragraphs })
+    heading = undefined
+    paragraphs = []
+    length = 0
+  }
+
+  for (const block of narrative) {
+    if (block.startsWith('### ')) {
+      addPage()
+      heading = block.slice(4)
+      continue
+    }
+
+    if (paragraphs.length === 4 || (paragraphs.length > 0 && length + block.length > 800)) addPage()
+    paragraphs.push(block)
+    length += block.length
+  }
+
+  addPage()
+  pages.push({ kind: 'closing', text: blocks.at(-2), finalLine: blocks.at(-1) })
+  return pages
+}
+
 export const chapters = chapterTitles.map((title, index) => {
   const id = index + 1
   if (id === 1) {
@@ -90,84 +297,11 @@ export const chapters = chapterTitles.map((title, index) => {
     return {
       id,
       title,
-      subtitle: 'Cuando una presencia comenzó a sentirse importante.',
+      subtitle: '',
       date: '2026-12-02',
       introduction: 'Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar.',
-      pages: [
-        { kind: 'cover' },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar. Si algo había quedado claro era que él había encontrado una manera de acercarse a ella, y no parecía tener muchas intenciones de desaprovecharla.',
-            'De vez en cuando volvía a preguntarle por aquella pulsera. Quizás la pregunta no era tan importante como parecía, pero tenía un propósito que él conocía muy bien: encontrar cualquier motivo para iniciar una conversación, llamar su atención y seguir formando parte de sus días.',
-            'Mientras tanto, había algo más que los mantenía conectados: un grupo de WhatsApp.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Allí compartían conversaciones, bromas y llamadas. A ella le encantaba hacer llamadas con aquellas personas. Disfrutaba de esos momentos en grupo, de escuchar las voces y participar en las conversaciones. Para ella quizás era una manera más de compartir y pasar el tiempo.',
-            'Pero él tenía una pequeña diferencia.',
-            'Entre todas aquellas personas, había alguien a quien realmente quería escuchar: a ella.',
-            'No era que no pudiera participar en las conversaciones de los demás. Era que, cuando ella estaba presente, su atención encontraba fácilmente un lugar al cual dirigirse.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Poco a poco, empezó a darse cuenta de que ya no le bastaba con coincidir con ella en un grupo. Quería conocerla más, tener sus propias conversaciones y encontrar momentos en los que no hiciera falta que hubiera nadie más alrededor.',
-            'Sin embargo, no todo iba a ser tan sencillo.',
-            'En medio de aquella cercanía apareció otro muchacho que también comenzó a acercarse a ella. Parecía tener un interés que iba más allá de una simple amistad.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Y aunque todavía no existía entre ellos una relación que le permitiera reclamar algo, él no pudo evitar sentir que alguien estaba intentando ocupar un espacio que, en su corazón, ya comenzaba a considerar especial.',
-            'Quizás aquel muchacho quiso acercarse demasiado. Quizás intentó convertirse en alguien importante para ella. Él sintió que podía perder una oportunidad que ni siquiera sabía si realmente tenía.',
-            'Pero, con el paso del tiempo, las conversaciones entre ellos continuaron.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Ella y aquel grupo fueron dejando de compartir tantos momentos, y las circunstancias permitieron que él pudiera acercarse más y conocerla mejor.',
-            'Entonces comenzaron a aparecer más encuentros.',
-            'Ya no se trataba solamente de una pulsera, de una llamada grupal o de encontrar una excusa para escribirle. Poco a poco fueron acumulando momentos propios, experiencias y conversaciones que hacían que aquella conexión tuviera cada vez más importancia.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Pero hubo una situación que él no pudo ignorar tan fácilmente.',
-            'En una ocasión se organizó una comida. Aquel muchacho también quería ir, pero parecía preferir que ella fuera solamente con él. Ella aceptó la invitación y, aunque también invitó a nuestro protagonista, aquello no terminó de hacerle sentir tranquilo.',
-            'Él no entendía por qué había aceptado una invitación de alguien que, desde su perspectiva, había demostrado tener otras intenciones.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'No se trataba simplemente de ir a comer. Lo que le incomodaba era la posibilidad de que se estuviera permitiendo un acercamiento que él consideraba que debía tener ciertos límites.',
-            'Sin embargo, había un detalle importante: él nunca le expresó realmente lo que estaba pensando.',
-            'Se quedó con sus dudas, con su incomodidad y con una conversación que nunca llegó a tener. Por fuera quizás todo parecía estar bien, pero por dentro comenzó a preguntarse si valía la pena continuar acercándose.',
-          ],
-        },
-        {
-          kind: 'text',
-          paragraphs: [
-            'Incluso pensó en detenerse.',
-            'No quería estar en una historia donde sintiera que debía competir por la atención de alguien. Tampoco quería acercarse a una persona que, según lo que él entendía, podía estar dando oportunidades a alguien más sin sentir lo mismo por esa persona.',
-            'Pero ¿cómo podía pedir claridad si ni siquiera había encontrado la manera de expresar lo que sentía?',
-            'Todavía no eran novios. No habían establecido promesas ni acuerdos.',
-          ],
-        },
-        {
-          kind: 'closing',
-          text: 'A veces, el amor no llega anunciándose. A veces comienza con una amistad, una conversación y una simple excusa que termina significando mucho más.',
-          finalLine: 'Y él estaba empezando a descubrirlo, aunque todavía no supiera qué hacer con todo aquello.',
-        },
-      ],
-      closingMessage: 'La historia continúa en el capítulo 3.',
+      pages: createChapterTwoPages(),
+      closingMessage: '',
     }
   }
   if (id === 18) {
