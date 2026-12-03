@@ -317,7 +317,7 @@ function ChapterReader() {
               <div className="chapter-closing">
                 <span className="closing-ornament" aria-hidden="true">✦</span>
                 <blockquote>{storyParagraph(page.text)}</blockquote>
-                <p className="closing-final-line">{storyParagraph(page.finalLine)}</p>
+                {page.finalLine && <p className="closing-final-line">{storyParagraph(page.finalLine)}</p>}
                 {chapter.closingMessage && <p className="closing-invitation">{chapter.closingMessage}</p>}
                 <Link className="closing-calendar-link" to="/calendario">Volver al calendario <ArrowRight size={16} /></Link>
               </div>

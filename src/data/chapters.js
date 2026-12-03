@@ -1,7 +1,7 @@
 export const chapterTitles = [
   'La noche en que todo comenzó',
   'Cuando empezó a importarle demasiado',
-  'Después de aquella noche.',
+  'Una cita que no necesitaba un plan',
   'Conversaciones que se hicieron costumbre.',
   'Tres meses y un sentimiento.',
   'No todo tenía que suceder de inmediato.',
@@ -27,7 +27,6 @@ const pendingPages = (chapterNumber) => [
 ]
 
 const chapterTwoContent = `# Capítulo 2
-
 ## Cuando empezó a importarle demasiado
 Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar. Si algo había quedado claro era que él había encontrado una manera de acercarse a ella, y no parecía tener muchas intenciones de desaprovecharla.
 
@@ -196,6 +195,51 @@ Se estaba convirtiendo en alguien cuya presencia le importaba mucho más de lo q
 
 *Y él estaba empezando a descubrirlo. Todavía no sabía cómo expresar lo que sentía, ni cómo interpretar todo lo que estaba viviendo. Pero ya había algo que tenía claro: su corazón comenzaba a involucrarse mucho más de lo que había planeado.*`
 
+const chapterThreeContent = `# Una cita que no necesitaba un plan
+Y así seguimos… hablando, hablando y hablando. Las llamadas se hicieron cada vez más frecuentes, las conversaciones parecían no terminar nunca y, poco a poco, fuimos compartiendo más de nuestras vidas.
+
+Claro que no todo era perfecto. Tuvimos algunas discusiones y momentos complicados, pero, de alguna manera, seguíamos encontrando razones para volver a hablar.
+
+Había algo que ella todavía no sabía: mi verdadera edad.
+
+Yo le había mentido porque tenía miedo de que, al descubrir que era menor que ella, cambiara la forma en que me veía o simplemente dejara de interesarse en mí. Quería que pudiera conocerme primero, conocer mi manera de pensar, mi comportamiento y la forma en que la trataba, sin que mi edad fuera lo primero que definiera quién era yo.
+
+Pero llegó mi cumpleaños y, como si el destino hubiera decidido que ya era suficiente, un amigo mío terminó diciéndole la verdad.
+
+Ella se sorprendió. No se lo esperaba. Sin embargo, no me dijo nada en ese momento.
+
+Y aunque sabía que había comenzado nuestra historia con una mentira, también sentía que había podido demostrarle algo: que mi edad no necesariamente reflejaba mi manera de comportarme, mi forma de pensar o la madurez con la que podía tratarla. No quería que me viera como alguien mayor por un número, sino que pudiera conocer realmente quién era yo.
+
+Y entonces llegó nuestra primera cita.
+
+Fuimos a Ágora. Comimos, entramos a algunos juegos y, sinceramente, no encontrábamos demasiadas cosas que hacer. No había un gran plan, ni una lista de actividades, ni nada extraordinario preparado para aquel día.
+
+Pero estaba con ella.
+
+Y eso, de alguna manera, hacía que todo fuera diferente.
+
+Hubo un detalle que todavía recuerdo con muchísimo cariño. Ella me dijo que me comprara unos tenis que le gustaban mucho. Eran unos Alexander McQueen blancos. Al final, terminamos combinándolos, y ese pequeño gesto se convirtió en uno de esos recuerdos que parecen sencillos, pero que uno guarda con mucho cariño.
+
+Recuerdo que ella me estaba agarrando de la mano y que los tenis se veían perfectamente. Creo que fue ella quien propuso que nos tomáramos una foto. Y así conseguimos nuestra primera fotografía romántica.
+
+Nuestra primera foto juntos de esa manera.
+
+No sentía aquellos nervios de conocer a alguien por primera vez. Ya nos habíamos visto muchísimas veces y estaba acostumbrado a su presencia. Pero eso no hizo que el momento fuera menos especial. Al contrario, había algo muy bonito en poder compartir un día así con ella.
+
+Puede que Ágora no tuviera demasiadas cosas que ofrecer aquella tarde. Puede que no encontráramos el plan perfecto ni supiéramos exactamente qué hacer. Pero, cuando miro atrás, me doy cuenta de que nunca se trató realmente del lugar.
+
+Se trataba de ella.
+
+De caminar juntos, de tomarnos aquella fotografía, de combinar nuestros tenis y de guardar un recuerdo que, sin saberlo, terminaría teniendo un lugar importante en nuestra historia.
+
+Porque a veces uno espera que los momentos especiales estén llenos de grandes planes, lugares increíbles y experiencias extraordinarias. Pero aquella primera cita me enseñó que no siempre hace falta todo eso.
+
+A veces basta con estar al lado de la persona con la que quieres compartirlo.
+
+Y aunque aquel día tuvo sus complicaciones, hay una parte de esa salida que prefiero guardar con una sonrisa: nuestra primera cita, nuestros tenis combinados y aquella primera foto romántica.
+
+**Porque no recuerdo aquel día por todo lo que hicimos en Ágora. Lo recuerdo porque lo viví con ella.**`
+
 const createChapterTwoPages = () => {
   const blocks = chapterTwoContent.trim().split(/\n\n+/).flatMap((block) => {
     const newline = block.indexOf('\n')
@@ -230,6 +274,31 @@ const createChapterTwoPages = () => {
 
   addPage()
   pages.push({ kind: 'closing', text: blocks.at(-2), finalLine: blocks.at(-1) })
+  return pages
+}
+
+const createChapterThreePages = () => {
+  const paragraphs = chapterThreeContent.trim().split(/\n\n+/).slice(1)
+  const closingText = paragraphs.pop()
+  const pages = [{ kind: 'cover' }]
+  let pageParagraphs = []
+  let length = 0
+
+  const addPage = () => {
+    if (pageParagraphs.length === 0) return
+    pages.push({ kind: 'text', paragraphs: pageParagraphs })
+    pageParagraphs = []
+    length = 0
+  }
+
+  for (const paragraph of paragraphs) {
+    if (pageParagraphs.length === 3 || (pageParagraphs.length > 0 && length + paragraph.length > 650)) addPage()
+    pageParagraphs.push(paragraph)
+    length += paragraph.length
+  }
+
+  addPage()
+  pages.push({ kind: 'closing', text: closingText, finalLine: '' })
   return pages
 }
 
@@ -297,10 +366,21 @@ export const chapters = chapterTitles.map((title, index) => {
     return {
       id,
       title,
-      subtitle: '',
+      subtitle: '02 de diciembre',
       date: '2026-12-02',
       introduction: 'Después de aquella noche del 31 de diciembre, las cosas no se quedaron en una simple pulsera ni en una excusa para hablar.',
       pages: createChapterTwoPages(),
+      closingMessage: '',
+    }
+  }
+  if (id === 3) {
+    return {
+      id,
+      title,
+      subtitle: '03 de diciembre',
+      date: '2026-12-03',
+      introduction: 'Y así seguimos… hablando, hablando y hablando.',
+      pages: createChapterThreePages(),
       closingMessage: '',
     }
   }
