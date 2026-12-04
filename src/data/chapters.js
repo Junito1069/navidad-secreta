@@ -2,7 +2,7 @@ export const chapterTitles = [
   'La noche en que todo comenzó',
   'Cuando empezó a importarle demasiado',
   'Una cita que no necesitaba un plan',
-  'Conversaciones que se hicieron costumbre.',
+  'Un ramo para todo lo que sentía',
   'Tres meses y un sentimiento.',
   'No todo tenía que suceder de inmediato.',
   'Un sentimiento sin nombre.',
@@ -240,6 +240,61 @@ Y aunque aquel día tuvo sus complicaciones, hay una parte de esa salida que pre
 
 **Porque no recuerdo aquel día por todo lo que hicimos en Ágora. Lo recuerdo porque lo viví con ella.**`
 
+const chapterFourContent = `# Un ramo para todo lo que sentía
+Después de todo lo que habíamos vivido, de aquellas conversaciones interminables, de nuestra primera cita y de tantos momentos que poco a poco se iban convirtiendo en recuerdos, comencé a sentir algo diferente.
+
+Ya no era simplemente que me gustara hablar con ella o que disfrutara pasar tiempo a su lado. Sentía que nuestra conexión estaba creciendo. Cada vez me parecía más especial, cada vez encontraba más razones para quererla y, sin darme cuenta, estaba empezando a sentir algo mucho más grande de lo que había imaginado al principio.
+
+Y llegó un momento en el que sentí que tenía que expresárselo de alguna manera.
+
+No quería esperar a una fecha especial, ni necesitaba que ocurriera algo extraordinario para tener un detalle con ella. Simplemente quería regalarle flores. Quería que supiera que había alguien que pensaba en ella y que sentía algo muy bonito por su presencia en mi vida.
+
+Así que decidí comprarle su primer ramo de flores.
+
+Lo compré con dos días de anticipación, pero, por alguna razón, no conseguí entregárselo cuando lo había planeado. Los días pasaron y las flores comenzaron a perder aquella frescura que tenían cuando las compré. Aun así, no quería quedarme sin dárselas.
+
+Hasta que llegó el momento.
+
+Ella fue a mi casa a hacer algo y vi la oportunidad de entregárselas. No voy a negar que estaba nervioso. Muchísimo. A veces uno puede tener muy claro lo que siente, pero cuando llega el momento de demostrarlo, las palabras y hasta los movimientos parecen complicarse.
+
+Y así estaba yo, con aquel ramo en las manos y con todos esos sentimientos que no sabía cómo expresar.
+
+Finalmente se lo entregué.
+
+Quizá las flores ya no estaban tan bonitas como el día que las compré, quizá no fue el momento perfecto y quizá yo tampoco supe disimular los nervios. Pero aquello nunca se trató de regalarle el ramo más bonito ni de hacer algo impresionante.
+
+Se trataba de ella.
+
+No había un motivo específico, un aniversario o una ocasión que justificara el regalo. Se lo di porque la quería, porque me hacía sentir especial y porque necesitaba encontrar una manera de mostrarle una pequeña parte de todo lo que llevaba dentro.
+
+Y después de aquel momento, la vida siguió.
+
+Seguimos hablando, compartiendo y descubriendo todas esas cosas que teníamos en común. Coincidíamos en muchísimas cosas, hacíamos planes, compartíamos momentos y seguíamos construyendo una historia que, aunque no siempre era sencilla, tenía algo que nos hacía regresar el uno al otro.
+
+Pero tampoco todo era bonito.
+
+Tuvimos muchísimas discusiones, algunas por cosas que hoy probablemente consideraría insignificantes. Eran situaciones que, mirando hacia atrás, puedo atribuir en parte a nuestra inmadurez y a la manera en que estábamos aprendiendo a manejar lo que sentíamos.
+
+A veces, por cosas pequeñas, terminábamos discutiendo. Y aunque existía una conexión muy grande, no siempre sabíamos cómo cuidarla.
+
+También atravesamos una situación familiar que terminó afectándonos. Mi mamá hizo algo sin tener la intención de perjudicarnos, pero su acción tuvo consecuencias en la relación que estábamos construyendo. Fue a hablar a su casa y aquello provocó que ella llegara a pensar en dejar de hablar conmigo.
+
+Fue una situación complicada, porque algo que no había nacido con la intención de separarnos terminó poniendo en duda el vínculo que teníamos.
+
+Y, como si las discusiones y los malentendidos no fueran suficientes, todavía tuvimos que atravesar otras situaciones que pusieron a prueba nuestra conexión.
+
+Hubo momentos en los que parecía que todo podía terminar, momentos en los que las cosas se complicaban más de lo necesario y en los que quizá ninguno de los dos sabía exactamente cómo manejar lo que estaba pasando.
+
+Pero, de alguna manera, seguíamos hablando.
+
+El tiempo fue pasando y muchas de aquellas situaciones fueron quedando atrás. Lo que en algún momento pareció tan grande terminó perdiendo importancia frente a todo lo que todavía compartíamos.
+
+No éramos perfectos. Cometíamos errores, discutíamos y muchas veces no sabíamos cómo actuar. Pero seguíamos coincidiendo, seguíamos encontrándonos y seguíamos formando parte de la vida del otro.
+
+Y si algo me dejó aquella etapa fue entender que los sentimientos no siempre se expresan con grandes declaraciones. A veces aparecen en una llamada que se alarga, en una conversación sin motivo, en un detalle inesperado o en un ramo de flores que quizá ya no estaba tan fresco, pero que llevaba consigo una intención enorme.
+
+**Porque aquel ramo no fue por una fecha especial. Fue simplemente porque ella se había convertido en alguien especial para mí.**`
+
 const createChapterTwoPages = () => {
   const blocks = chapterTwoContent.trim().split(/\n\n+/).flatMap((block) => {
     const newline = block.indexOf('\n')
@@ -279,6 +334,31 @@ const createChapterTwoPages = () => {
 
 const createChapterThreePages = () => {
   const paragraphs = chapterThreeContent.trim().split(/\n\n+/).slice(1)
+  const closingText = paragraphs.pop()
+  const pages = [{ kind: 'cover' }]
+  let pageParagraphs = []
+  let length = 0
+
+  const addPage = () => {
+    if (pageParagraphs.length === 0) return
+    pages.push({ kind: 'text', paragraphs: pageParagraphs })
+    pageParagraphs = []
+    length = 0
+  }
+
+  for (const paragraph of paragraphs) {
+    if (pageParagraphs.length === 3 || (pageParagraphs.length > 0 && length + paragraph.length > 650)) addPage()
+    pageParagraphs.push(paragraph)
+    length += paragraph.length
+  }
+
+  addPage()
+  pages.push({ kind: 'closing', text: closingText, finalLine: '' })
+  return pages
+}
+
+const createChapterFourPages = () => {
+  const paragraphs = chapterFourContent.trim().split(/\n\n+/).slice(1)
   const closingText = paragraphs.pop()
   const pages = [{ kind: 'cover' }]
   let pageParagraphs = []
@@ -381,6 +461,17 @@ export const chapters = chapterTitles.map((title, index) => {
       date: '2026-12-03',
       introduction: 'Y así seguimos… hablando, hablando y hablando.',
       pages: createChapterThreePages(),
+      closingMessage: '',
+    }
+  }
+  if (id === 4) {
+    return {
+      id,
+      title,
+      subtitle: '04 de diciembre',
+      date: '2026-12-04',
+      introduction: 'Después de todo lo que habíamos vivido, comencé a sentir algo diferente.',
+      pages: createChapterFourPages(),
       closingMessage: '',
     }
   }
