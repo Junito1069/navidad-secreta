@@ -3,7 +3,7 @@ export const chapterTitles = [
   'Cuando empezó a importarle demasiado',
   'Una cita que no necesitaba un plan',
   'Un ramo para todo lo que sentía',
-  'Tres meses y un sentimiento.',
+  'Una promesa que tenía que demostrar',
   'No todo tenía que suceder de inmediato.',
   'Un sentimiento sin nombre.',
   'Cuando las cosas dejaron de ser fáciles.',
@@ -295,6 +295,39 @@ Y si algo me dejó aquella etapa fue entender que los sentimientos no siempre se
 
 **Porque aquel ramo no fue por una fecha especial. Fue simplemente porque ella se había convertido en alguien especial para mí.**`
 
+const chapterFiveContent = `### El anillo y la promesa
+Recuerdo que todo ocurrió un miércoles.
+
+Estábamos en la iglesia. Y, sinceramente, todavía no sé cómo terminamos coincidiendo y yéndonos juntos después de todo lo que había pasado. Ella estaba muy enojada conmigo y el ambiente entre nosotros se sentía bastante tenso.
+
+Yo no tenía ni el descaro de actuar como si nada hubiera sucedido. Después de haber cometido semejante imprudencia, sentía que no tenía derecho a llegar y hablarle como si todo estuviera bien.
+
+Por eso decidí escribirle una carta.
+
+En ella le expliqué la promesa que quería hacerle, lo que significaba para mí y mi compromiso de cambiar. También llevaba conmigo aquel anillo que había elegido para representar esas palabras.
+
+Cuando llegó el momento, no tuve el valor de entregárselo de una manera especial ni de explicarle todo mirándola a los ojos. Simplemente le dije:
+
+«Toma, eso».
+
+Ella se lo llevó sin saber realmente qué era lo que le estaba dando. No fue hasta que llegó a su casa que pudo ver el anillo y leer aquella carta.
+
+Después de eso, me escribió por WhatsApp.
+
+Y fue allí donde las cosas cambiaron. Me perdonó del todo y decidió darme otra oportunidad.
+
+Una oportunidad más.
+
+Y no sé si alguna vez voy a poder explicar lo mucho que significó eso para mí. Porque sabía que no tenía por qué hacerlo. Había cometido un error, la había hecho pasar por una situación que no merecía y, aun así, decidió permitirme demostrarle que podía ser diferente.
+
+Ese anillo terminó convirtiéndose en algo muy importante para mí. No por su precio ni por lo que representaba materialmente, sino por lo que había detrás: una promesa que hice y que me propuse no romper.
+
+Y hoy, cuando recuerdo aquel miércoles, pienso en todas las oportunidades que me ha dado, en la paciencia que ha tenido conmigo y en lo mucho que significa para mí que siga formando parte de mi vida.
+
+No quiero olvidar que una oportunidad también es una responsabilidad. Que el perdón no se exige y que el amor no se demuestra solamente con palabras, regalos o promesas, sino con la manera en que uno decide actuar después de equivocarse.
+
+**Ella me dio otra oportunidad. Y yo quería pasar el resto de nuestra historia demostrándole que no se había equivocado al dármela.**`
+
 const createChapterTwoPages = () => {
   const blocks = chapterTwoContent.trim().split(/\n\n+/).flatMap((block) => {
     const newline = block.indexOf('\n')
@@ -367,6 +400,36 @@ const createChapterFourPages = () => {
   const addPage = () => {
     if (pageParagraphs.length === 0) return
     pages.push({ kind: 'text', paragraphs: pageParagraphs })
+    pageParagraphs = []
+    length = 0
+  }
+
+  for (const paragraph of paragraphs) {
+    if (pageParagraphs.length === 3 || (pageParagraphs.length > 0 && length + paragraph.length > 650)) addPage()
+    pageParagraphs.push(paragraph)
+    length += paragraph.length
+  }
+
+  addPage()
+  pages.push({ kind: 'closing', text: closingText, finalLine: '' })
+  return pages
+}
+
+const createChapterFivePages = () => {
+  const [firstBlock, ...paragraphs] = chapterFiveContent.trim().split(/\n\n+/)
+  const headingEnd = firstBlock.indexOf('\n')
+  const heading = firstBlock.slice(0, headingEnd)
+  paragraphs.unshift(firstBlock.slice(headingEnd + 1))
+  const closingText = paragraphs.pop()
+  const pages = [{ kind: 'cover' }]
+  let pageHeading = heading.slice(4)
+  let pageParagraphs = []
+  let length = 0
+
+  const addPage = () => {
+    if (pageParagraphs.length === 0) return
+    pages.push({ kind: 'text', heading: pageHeading, paragraphs: pageParagraphs })
+    pageHeading = undefined
     pageParagraphs = []
     length = 0
   }
@@ -472,6 +535,17 @@ export const chapters = chapterTitles.map((title, index) => {
       date: '2026-12-04',
       introduction: 'Después de todo lo que habíamos vivido, comencé a sentir algo diferente.',
       pages: createChapterFourPages(),
+      closingMessage: '',
+    }
+  }
+  if (id === 5) {
+    return {
+      id,
+      title,
+      subtitle: '05 de diciembre',
+      date: '2026-12-05',
+      introduction: 'Recuerdo que todo ocurrió un miércoles.',
+      pages: createChapterFivePages(),
       closingMessage: '',
     }
   }
