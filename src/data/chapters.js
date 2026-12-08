@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-No puedo completar esta operación porque necesito el contenido completo actualizado de chapters.js y el contenido base no está disponible como texto editable directo en el entorno actual.
-=======
 export const chapterTitles = [
   'La noche en que todo comenzó',
   'Cuando empezó a importarle demasiado',
@@ -8,7 +5,7 @@ export const chapterTitles = [
   'Un ramo para todo lo que sentía',
   'Una promesa que tenía que demostrar',
   'La bandera que llevaba su significado',
-  'Un sentimiento sin nombre.',
+  'Junior pone un huevo 🥚',
   'Cuando las cosas dejaron de ser fáciles.',
   'Las oportunidades que no se deben desperdiciar.',
   'Aprender a ser alguien mejor.',
@@ -375,6 +372,48 @@ Hoy recuerdo aquella segunda cita y aquella bandera de danza como uno de esos de
 
 **A veces, el regalo más bonito no es el que más cuesta, sino el que demuestra que prestaste atención a algo que la otra persona te confió.**`
 
+const chapterSevenContent = `# Capítulo 7
+## Junior pone un huevo 🥚
+Hay conflictos que uno nunca imagina que van a aparecer. Yo tampoco pensé que unas amistades que prácticamente pertenecían al pasado terminarían convirtiéndose en una prueba para nuestra relación.
+
+Antes de conocer a mi dulcito de coco, había tenido algunas amigas en la escuela. Pero, por distintas circunstancias personales, fui alejándome. Pasaba poco tiempo allí, casi no hablaba con ellas y, sin que hubiera una despedida formal ni un gran momento que marcara el final, aquella amistad fue quedando atrás.
+
+Cuando empecé mi relación, ellas intentaron recuperar la cercanía de antes. Yo no quería retomar esas amistades; no sentía que las necesitara ni que me hicieran falta. El problema era que no sabía cómo rechazar ese acercamiento sin parecer desagradable o hacer sentir mal a alguien. Quería encontrar una manera de distanciarme sin tener que enfrentar la situación directamente.
+
+Y aquí viene la parte en la que, si la historia fuera una comedia, yo probablemente pondría un huevo del susto: yo tenía una postura muy clara sobre las amistades de mi pareja con otros hombres. No me gustaban las conversaciones innecesarias, las amistades demasiado íntimas ni esas cercanías en las que alguien podía estar esperando una oportunidad para acercarse sentimentalmente.
+
+Desde mi manera de ver las cosas, a veces un hombre usa cualquier excusa para iniciar una conversación y mantener una cercanía que parece inofensiva, aunque quizá esconda otras intenciones. Yo había tratado de explicarle que no siempre se trata de desconfiar de la pareja, sino de reconocer ciertas situaciones antes de que se conviertan en un problema. Para mí, respetar la relación también significaba tomar en cuenta los límites que habíamos establecido.
+
+Pero mientras defendía esos límites con tanta seguridad, estaba a punto de tropezarme con una contradicción propia.
+
+Mis antiguas amigas empezaron a agregarme a un grupo. Yo me salía; después volvían a agregarme. La situación se repitió. No estaba buscando volver a formar parte de sus vidas, pero tampoco estaba resolviéndolo de frente. En vez de hablar con claridad, oculté lo que ocurría con la esperanza de encontrar una forma de cerrar aquel acercamiento sin provocar una discusión.
+
+Al final, mi silencio hizo justo lo contrario. Cuando mi chica descubrió lo que estaba pasando, algo que quizá podía haberse explicado desde el principio se convirtió en un problema de confianza. Yo había querido evitar una conversación incómoda y terminé creando una mucho más difícil.
+
+Había, además, una circunstancia que me hacía dudar sobre cómo cortar el contacto. Me había enterado de que una de ellas estaba atravesando una situación emocional muy difícil y tenía pensamientos de quitarse la vida. No quería apartarme de golpe sin considerar lo que estaba viviendo. Me preocupaba que una distancia brusca pudiera hacerla sentir peor, y eso me hizo postergar una decisión que ya sabía que tenía que tomar con cuidado.
+
+Pero esa preocupación no convertía el secreto en una buena decisión. Tampoco borraba los límites que yo mismo decía defender. Podía preocuparme por alguien y, al mismo tiempo, ser honesto con mi pareja sobre lo que estaba ocurriendo. La situación de mi amiga merecía compasión; nuestra relación merecía sinceridad. Yo no supe sostener ambas cosas a la vez.
+
+En la escuela, yo no estaba intentando recuperar aquellas amistades. Mi rutina seguía casi igual: me sentaba atrás, adelantaba cuadernos y tareas pendientes, jugaba baloncesto durante el recreo y hablaba con mi chica cuando podía. No buscaba sentarme junto a ellas; eran ellas quienes se acercaban. A veces escuchaba sus conversaciones sin participar. Recuerdo incluso una ocasión en que me preguntaron por mi pareja y fue de las pocas veces que hablé con ellas sobre nuestra relación.
+
+Eso era lo que yo veía como prueba de que no estaba buscando nada. Pero había otra verdad que me costaba mirar: aunque no buscara esas amistades, estaba permitiendo que una situación que no quería siguiera abierta. No hacía falta que yo tuviera malas intenciones para que mi silencio afectara a la persona que amaba.
+
+Cuando mi chica lo descubrió, tuve que explicar lo ocurrido y pedirle disculpas. Finalmente hice lo que habría sido mejor desde el principio: hablar claramente con aquellas personas, establecer distancia y cerrar esa etapa. Desde entonces cada uno tomó su camino. Volví a concentrarme en mis tareas, mis cuadernos y el baloncesto, y el contacto con ellas quedó reducido al mínimo.
+
+Pensé que, una vez aclarado aquello, el conflicto terminaría. No fue así. Mi chica también empezó a cuestionar los límites que yo había establecido sobre las amistades con otros hombres. Desde su perspectiva, si yo había permitido que algo parecido ocurriera, no podía pedirle que respetara límites que yo mismo no había sabido cumplir.
+
+Yo sentía que las circunstancias eran distintas. No estaba intentando retomar aquellas amistades y había una situación emocional delicada que me preocupaba. Pero también tenía que hacerme una pregunta incómoda: ¿cómo podía pedir algo que yo mismo no había sabido cumplir desde el principio? Mis motivos podían explicar mis dudas; no podían hacer desaparecer la contradicción.
+
+Yo no necesitaba amistades femeninas para sentirme acompañado. Para mí, mi pareja ocupaba un lugar que nadie más podía ocupar, y no entendía por qué ella sentía la necesidad de mantener ciertas amistades cuando yo no sentía esa misma necesidad. Pero entender mi manera de amar no significaba que ella tuviera que sentir exactamente lo mismo.
+
+Las discusiones repetidas sobre ese tema empezaron a tocar una parte más vulnerable de mí. Me pregunté si de verdad era suficiente para ella, si lo que yo le ofrecía no bastaba o si había algo que otras personas podían darle y que yo no. No eran preguntas justas para hacerle cargar a ella, pero eran las dudas que se me instalaban por dentro. Yo quería que ella comprendiera mis límites y, al mismo tiempo, necesitaba aprender a comprender qué significaban para ella la amistad, la confianza y la libertad.
+
+No creo que ninguno de los dos fuera el villano de esta historia. Éramos dos personas queriéndose y mirando una misma situación desde lugares distintos. Yo veía riesgos y necesitaba sentir que cuidábamos la relación; ella veía una contradicción y necesitaba que mis palabras y mis actos coincidieran. Los dos teníamos algo que explicar y algo que escuchar.
+
+Amar a alguien no significa que ambos entiendan los límites, el respeto y la amistad de la misma manera. Yo había querido evitar lastimar a otras personas y terminé lastimando la confianza de quien más me importaba.
+
+Me costó aceptar que no bastaba con pedir respeto. También tenía que ser capaz de demostrarlo, ser coherente con lo que defendía y hablar antes de ocultar. Porque una relación no se construye solamente diciendo cuáles son los límites del otro; también se construye mirando los propios, admitiendo cuando uno falla y aprendiendo a cuidar, con honestidad, el amor que dice querer proteger.`
+
 const createChapterTwoPages = () => {
   const blocks = chapterTwoContent.trim().split(/\n\n+/).flatMap((block) => {
     const newline = block.indexOf('\n')
@@ -517,6 +556,31 @@ const createChapterSixPages = () => {
   return pages
 }
 
+const createChapterSevenPages = () => {
+  const paragraphs = chapterSevenContent.trim().split('\n').slice(2).join('\n').split(/\n\n+/)
+  const closingText = paragraphs.pop()
+  const pages = [{ kind: 'cover' }]
+  let pageParagraphs = []
+  let length = 0
+
+  const addPage = () => {
+    if (pageParagraphs.length === 0) return
+    pages.push({ kind: 'text', paragraphs: pageParagraphs })
+    pageParagraphs = []
+    length = 0
+  }
+
+  for (const paragraph of paragraphs) {
+    if (pageParagraphs.length === 3 || (pageParagraphs.length > 0 && length + paragraph.length > 650)) addPage()
+    pageParagraphs.push(paragraph)
+    length += paragraph.length
+  }
+
+  addPage()
+  pages.push({ kind: 'closing', text: closingText, finalLine: '' })
+  return pages
+}
+
 export const chapters = chapterTitles.map((title, index) => {
   const id = index + 1
   if (id === 1) {
@@ -632,6 +696,17 @@ export const chapters = chapterTitles.map((title, index) => {
       closingMessage: '',
     }
   }
+  if (id === 7) {
+    return {
+      id,
+      title,
+      subtitle: 'Cuando el silencio convirtió una contradicción en un problema de confianza.',
+      date: '2026-12-07',
+      introduction: 'Hay conflictos que uno nunca imagina que van a aparecer.',
+      pages: createChapterSevenPages(),
+      closingMessage: '',
+    }
+  }
   if (id === 18) {
     return {
       id,
@@ -658,4 +733,3 @@ export const chapters = chapterTitles.map((title, index) => {
     closingMessage: 'La historia continúa mañana.',
   }
 })
->>>>>>> 7532d29 (cap06)
